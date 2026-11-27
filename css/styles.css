@@ -495,6 +495,50 @@ p {
   color: #e9c9b8;
 }
 
+.featured-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.featured-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 0.95rem 1.7rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgba(68, 32, 38, 0.18);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.featured-button--wine {
+  background-color: var(--wine);
+  color: #fff8f2;
+}
+
+.featured-button--gold {
+  background-color: var(--gold);
+  color: #291e14;
+}
+
+.featured-button:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 9px 22px rgba(68, 32, 38, 0.25);
+}
+
+@media (max-width: 480px) {
+  .featured-button {
+    width: 100%;
+  }
+}
+
 /* Sections */
 
 .section {
